@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Lantern Reader
+## Notes: Offline book and audiobook reader. Open with /lantern
+## Version: 0.8.0
+## SavedVariables: LanternReaderDB
+Books.lua
+AudiobookCatalog.lua
+BookView.lua
+Audiobooks.lua
+Reader.lua
